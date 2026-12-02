@@ -10,14 +10,22 @@ The _{{ app:project_name }}_ file offers a collection of richly-cited and annota
 
 ## Project development and maintenance
 
-| name               | role         |
-| ------------------ | ------------ |
-| Heidi Hopkins      | Lead Curator |
-| Tom Klein          | Assistant Curator  |
-| Michael D. Maehr\* | Founding Curator |
-| David C. Eades\*   | Founding Species File Developer |
+### Current Working Group
 
-_\* Now inactive._
+| name | role |
+| ---- | ---- |
+| Heidi Hopkins | Lead Curator |
+| Tom Klein | Assistant Curator |
+| José Luis Pereira | Facilitator |
+| Matt Yoder | Facilitator |
+
+### Alumni
+
+| Michael D. Maehr | Founding Curator |
+| Rich Flood | Facilitator |
+| Marilyn Beckman | Facilitator |
+| David C. Eades | Founding Species File Developer |
+
 
 - **Cite** this website: Hopkins, H. & Klein, T., Miscellaneous Insecta Species File. [retrieval date]. <https://misc.speciesfile.org>. See also [Terms of use](#terms-of-use).
 
