@@ -21,6 +21,8 @@ The _{{ app:project_name }}_ file offers a collection of richly-cited and annota
 
 ### Alumni
 
+| name | role |
+| ---- | ---- |
 | Michael D. Maehr | Founding Curator |
 | Rich Flood | Facilitator |
 | Marilyn Beckman | Facilitator |
